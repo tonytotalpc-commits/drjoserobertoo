@@ -1,10 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Mail, MapPin } from "lucide-react";
 
-import portrait from "@/assets/jose-roberto-retrato.webp.asset.json";
-import portraitSmall from "@/assets/jose-roberto-retrato-720.webp.asset.json";
-import speaking from "@/assets/jose-roberto-microfone.webp.asset.json";
-import shareImage from "@/assets/jose-roberto-compartilhamento.jpg.asset.json";
 import { AreaCard, AttendanceSteps } from "@/components/site/Areas";
 import { ArticleCard, ArticleTopics } from "@/components/site/Articles";
 import { Faq } from "@/components/site/Faq";
@@ -23,6 +19,12 @@ import { articles } from "@/content/articles";
 import { site } from "@/content/site";
 import { originFromMatches } from "@/lib/seo";
 import { cn } from "@/lib/utils";
+
+// Photos are plain files in public/assets, served from the site's own address on any host.
+const portrait = { url: "/assets/jose-roberto-retrato.webp" };
+const portraitSmall = { url: "/assets/jose-roberto-retrato-720.webp" };
+const speaking = { url: "/assets/jose-roberto-microfone.webp" };
+const shareImage = { url: "/assets/jose-roberto-compartilhamento.jpg" };
 
 const title = "Advogado em Mogi das Cruzes | José Roberto Rodrigues Jr.";
 const description =
