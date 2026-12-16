@@ -13,7 +13,6 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
-import { getRequestOrigin } from "../lib/origin.functions";
 import { areas } from "../content/areas";
 import { site } from "../content/site";
 import { SiteHeader } from "../components/site/SiteHeader";
@@ -82,14 +81,12 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  // The site origin feeds canonical URLs, og:url and structured data; resolved once per visit.
-  loader: async () => ({ origin: await getRequestOrigin().catch(() => undefined) }),
-  staleTime: Infinity,
-  head: ({ loaderData, matches }) => {
-    const origin = loaderData?.origin;
+  head: ({ matches }) => {
+    // Always the official address, so every host (preview included) points search engines to it.
+    const origin = site.url;
     const pathname = matches[matches.length - 1]?.pathname ?? "/";
     const path = pathname === "/" ? "/" : pathname.replace(/\/$/, "");
-    const url = origin ? `${origin}${path}` : undefined;
+    const url = `${origin}${path}`;
 
     return {
       // Each content route sets its own title and description. Never add og:image here.
@@ -106,7 +103,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         { property: "og:description", content: siteDescription },
         { property: "og:type", content: "website" },
         { name: "twitter:card", content: "summary_large_image" },
-        ...(url ? [{ property: "og:url", content: url }] : []),
+        { property: "og:url", content: url },
       ],
       links: [
         { rel: "stylesheet", href: appCss },
@@ -117,7 +114,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           rel: "stylesheet",
           href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Mulish:wght@400;500;600;700&display=swap",
         },
-        ...(url ? [{ rel: "canonical", href: url }] : []),
+        { rel: "canonical", href: url },
       ],
       scripts: [
         {
@@ -127,7 +124,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             "@type": "LegalService",
             name: `${site.name} — ${site.practice}`,
             description: siteDescription,
-            ...(origin ? { url: `${origin}/`, "@id": `${origin}/#escritorio` } : {}),
+            url: `${origin}/`,
+            "@id": `${origin}/#escritorio`,
             telephone: site.phoneE164,
             address: {
               "@type": "PostalAddress",

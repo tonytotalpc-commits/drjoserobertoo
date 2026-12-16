@@ -17,7 +17,6 @@ import {
 import { areas } from "@/content/areas";
 import { articles } from "@/content/articles";
 import { site } from "@/content/site";
-import { originFromMatches } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 
 // Photos are plain files in public/assets, served from the site's own address on any host.
@@ -31,9 +30,8 @@ const description =
   "Escritório de advocacia multidisciplinar em Mogi das Cruzes: Direito Criminal, Civil, de Família, do Trabalho, Imobiliário, das Sucessões, Empresarial e do Consumidor.";
 
 export const Route = createFileRoute("/")({
-  head: ({ matches }) => {
-    const origin = originFromMatches(matches);
-    const image = origin ? `${origin}${shareImage.url}` : undefined;
+  head: () => {
+    const image = `${site.url}${shareImage.url}`;
     return {
       meta: [
         { title },
@@ -42,14 +40,10 @@ export const Route = createFileRoute("/")({
         { property: "og:description", content: description },
         { property: "og:type", content: "website" },
         { name: "twitter:card", content: "summary_large_image" },
-        ...(image
-          ? [
-              { property: "og:image", content: image },
-              { property: "og:image:width", content: "1200" },
-              { property: "og:image:height", content: "630" },
-              { name: "twitter:image", content: image },
-            ]
-          : []),
+        { property: "og:image", content: image },
+        { property: "og:image:width", content: "1200" },
+        { property: "og:image:height", content: "630" },
+        { name: "twitter:image", content: image },
       ],
     };
   },

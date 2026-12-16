@@ -7,8 +7,9 @@ const mapsQuery = encodeURIComponent(
 );
 
 export const site = {
-  // Public address used by the sitemap; public/robots.txt repeats it. Update both on a domain change.
-  url: "https://drjoserobertooficial.lovable.app",
+  // Official address used by canonical URLs, og:url, share image, structured data and the sitemap;
+  // public/robots.txt repeats it. Update both on a domain change.
+  url: "https://www.drjoserobertoadv.com.br",
   name: "José Roberto Rodrigues Jr.",
   practice: "Advocacia",
   oab: "OAB/SP 416.380",
