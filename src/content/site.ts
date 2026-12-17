@@ -10,7 +10,12 @@ export const site = {
   // Official address used by canonical URLs, og:url, share image, structured data and the sitemap;
   // public/robots.txt repeats it. Update both on a domain change.
   url: "https://www.drjoserobertoadv.com.br",
-  name: "José Roberto Rodrigues Jr.",
+  name: "José Roberto Rodrigues Junior",
+  // Same name split in two lines for the logo lockups (header and footer).
+  nameLines: ["José Roberto", "Rodrigues Junior"],
+  // Name variants people search for; used only as alternateName in structured data.
+  nameVariants: ["Dr. José Roberto Rodrigues Junior", "José Roberto Rodrigues Jr.", "José Roberto Junior"],
+  practiceVariants: ["José Roberto Rodrigues Advocacia", "José Roberto Advogado"],
   practice: "Advocacia",
   oab: "OAB/SP 416.380",
   phoneDisplay: "+55 11 94084-4899",

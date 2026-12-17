@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { container, externalLink, eyebrow } from "@/components/site/styles";
 import { site } from "@/content/site";
 
-const title = "Política de Privacidade | José Roberto Rodrigues Jr. — Advocacia";
+const title = "Política de Privacidade | José Roberto Rodrigues Junior — Advocacia";
 const description =
   "Como este site trata dados pessoais, em conformidade com a Lei Geral de Proteção de Dados (LGPD).";
 

@@ -17,9 +17,9 @@ export function SiteFooter() {
             <Monogram className="text-[2.75rem]" />
             <span aria-hidden="true" className="h-10 w-px bg-gold-line" />
             <p className="font-serif text-lg uppercase leading-tight tracking-[0.1em] text-foreground">
-              José Roberto
+              {site.nameLines[0]}
               <br />
-              Rodrigues Jr.
+              {site.nameLines[1]}
             </p>
           </div>
           <p className="mt-5 text-sm leading-relaxed text-silver">

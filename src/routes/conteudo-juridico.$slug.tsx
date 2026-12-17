@@ -13,10 +13,10 @@ export const Route = createFileRoute("/conteudo-juridico/$slug")({
   head: ({ loaderData }) => {
     if (!loaderData) {
       return {
-        meta: [{ title: "Conteúdo Jurídico | José Roberto Rodrigues Jr." }, { name: "robots", content: "noindex" }],
+        meta: [{ title: "Conteúdo Jurídico | José Roberto Rodrigues Junior" }, { name: "robots", content: "noindex" }],
       };
     }
-    const title = `${loaderData.title} | José Roberto Rodrigues Jr.`;
+    const title = `${loaderData.title} | José Roberto Rodrigues Junior`;
     return {
       meta: [
         { title },

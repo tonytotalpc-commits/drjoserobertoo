@@ -25,9 +25,9 @@ const portraitSmall = { url: "/assets/jose-roberto-retrato-720.webp" };
 const speaking = { url: "/assets/jose-roberto-microfone.webp" };
 const shareImage = { url: "/assets/jose-roberto-compartilhamento.jpg" };
 
-const title = "Advogado em Mogi das Cruzes | José Roberto Rodrigues Jr.";
+const title = "José Roberto Rodrigues Junior | Advogado em Mogi das Cruzes";
 const description =
-  "Escritório de advocacia multidisciplinar em Mogi das Cruzes: Direito Criminal, Civil, de Família, do Trabalho, Imobiliário, das Sucessões, Empresarial e do Consumidor.";
+  "Dr. José Roberto Rodrigues Junior, advogado em Mogi das Cruzes. Atuação criminal, civil, de família, trabalhista, imobiliária, sucessória, empresarial e do consumidor.";
 
 export const Route = createFileRoute("/")({
   head: () => {
@@ -64,7 +64,7 @@ function Index() {
             src={portrait.url}
             srcSet={`${portraitSmall.url} 720w, ${portrait.url} 1200w`}
             sizes="(min-width: 1024px) 56vw, 100vw"
-            alt="José Roberto Rodrigues Jr., advogado em Mogi das Cruzes, em seu escritório"
+            alt="José Roberto Rodrigues Junior, advogado em Mogi das Cruzes, em seu escritório"
             width={1200}
             height={1200}
             fetchPriority="high"
@@ -95,7 +95,7 @@ function Index() {
               <span className="block text-[2.6rem] leading-[1.02] tracking-[0.03em] sm:text-6xl lg:text-[4.25rem]">
                 José Roberto
                 <br />
-                Rodrigues Jr.
+                Rodrigues Junior
               </span>
               <span className="mt-4 block font-sans text-sm font-semibold tracking-[0.42em] text-primary sm:text-base">
                 {site.practice}
@@ -160,7 +160,7 @@ function Index() {
             <div className="aspect-[3/4] overflow-hidden border border-gold-line shadow-soft">
               <img
                 src={speaking.url}
-                alt="José Roberto Rodrigues Jr. falando ao microfone em ambiente profissional"
+                alt="José Roberto Rodrigues Junior falando ao microfone em ambiente profissional"
                 width={900}
                 height={990}
                 loading="lazy"
@@ -170,7 +170,7 @@ function Index() {
             <div className="mt-10 aspect-[3/4] overflow-hidden border border-gold-line shadow-soft">
               <img
                 src={portraitSmall.url}
-                alt="Retrato de José Roberto Rodrigues Jr. em seu escritório de advocacia"
+                alt="Retrato de José Roberto Rodrigues Junior em seu escritório de advocacia"
                 width={720}
                 height={720}
                 loading="lazy"
@@ -185,7 +185,7 @@ function Index() {
               Sobre o advogado
             </p>
             <h2 className="mt-5 text-balance text-[2rem] uppercase leading-[1.1] tracking-[0.05em] text-foreground sm:text-[2.6rem]">
-              Conheça José Roberto Rodrigues Jr.
+              Conheça José Roberto Rodrigues Junior
             </h2>
             <div className="mt-7 space-y-5 text-[0.98rem] leading-relaxed text-silver">
               <p>
@@ -193,7 +193,7 @@ function Index() {
                 cada situação.
               </p>
               <p>
-                José Roberto Rodrigues Jr. é advogado e está à frente de um escritório de atuação
+                José Roberto Rodrigues Junior é advogado e está à frente de um escritório de atuação
                 multidisciplinar, com atendimento a pessoas físicas e jurídicas em Mogi das Cruzes
                 e em todo o território nacional.
               </p>
@@ -255,7 +255,7 @@ function Index() {
             <div className="relative aspect-[4/5] overflow-hidden border border-gold-line shadow-soft">
               <img
                 src={speaking.url}
-                alt="José Roberto Rodrigues Jr., advogado, falando ao microfone em ambiente profissional"
+                alt="José Roberto Rodrigues Junior, advogado, falando ao microfone em ambiente profissional"
                 width={900}
                 height={990}
                 loading="lazy"
@@ -331,7 +331,7 @@ function Index() {
           </Reveal>
           <Reveal delay={120} className="aspect-[4/3] overflow-hidden border border-gold-line shadow-soft lg:aspect-[16/10]">
             <iframe
-              title="Mapa do escritório de José Roberto Rodrigues Jr. em Mogi das Cruzes"
+              title="Mapa do escritório de José Roberto Rodrigues Junior em Mogi das Cruzes"
               src={site.mapsEmbedUrl}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

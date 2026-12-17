@@ -108,7 +108,9 @@ export function SiteHeader() {
           <span aria-hidden="true" className="h-9 w-px shrink-0 bg-gold-line" />
           <span className="min-w-0">
             <span className="block truncate font-serif text-[0.84rem] uppercase leading-tight tracking-[0.06em] text-foreground sm:text-base sm:tracking-[0.08em]">
-              {site.name}
+              {site.nameLines[0]}{" "}
+              <br className="sm:hidden xl:inline" />
+              {site.nameLines[1]}
             </span>
             <span className="mt-0.5 block text-[0.58rem] font-semibold uppercase tracking-[0.34em] text-primary">
               {site.practice}

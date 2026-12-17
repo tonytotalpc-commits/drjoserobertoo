@@ -33,7 +33,7 @@ use the editor.
 
 - Office facts (name, OAB, address, phone, links, menu) live only in `src/content/site.ts`; components import from it. Why: one place to correct real-world data.
 - Articles are typed entries in `src/content/articles.ts`; sections render cards only when the list is non-empty. Why: no empty or invented content. Move articles to the database once they are published regularly.
-- Header, footer and the WhatsApp button wrap `<Outlet />` in `src/routes/__root.tsx`; canonical URL, og:url and LegalService JSON-LD are built there from `site.url`, as is the home share image. Why: every host must point search engines to the one official domain.
+- Header, footer and the WhatsApp button wrap `<Outlet />` in `src/routes/__root.tsx`; canonical URL, og:url and LegalService, Person and WebSite JSON-LD are built there from `site.url`, as is the home share image. Why: every host must point search engines to the one official domain.
 - Colors and fonts come from tokens in `src/styles.css` (single dark theme); shared class strings are in `src/components/site/styles.ts`. Why: consistent identity.
 - Scroll entrances use `Reveal`; every animation must be disabled under `prefers-reduced-motion` in `src/styles.css`.
 - Photos are real files in `public/assets/` referenced by `/assets/<name>` paths (never `.asset.json` pointers or `/__l5e/` URLs); the favicon is `public/favicon.svg`. Why: the site must also deploy from GitHub to Vercel.

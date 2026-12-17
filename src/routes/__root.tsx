@@ -20,7 +20,7 @@ import { SiteFooter } from "../components/site/SiteFooter";
 import { WhatsAppFloat } from "../components/site/WhatsAppFloat";
 import { buttonGold, buttonOutline } from "../components/site/styles";
 
-const siteTitle = "José Roberto Rodrigues Jr. | Advocacia em Mogi das Cruzes";
+const siteTitle = "José Roberto Rodrigues Junior | Advocacia em Mogi das Cruzes";
 const siteDescription =
   "Escritório de advocacia multidisciplinar em Mogi das Cruzes, com atuação nas áreas criminal, civil, de família, trabalhista, imobiliária, sucessória, empresarial e do consumidor.";
 
@@ -87,6 +87,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     const pathname = matches[matches.length - 1]?.pathname ?? "/";
     const path = pathname === "/" ? "/" : pathname.replace(/\/$/, "");
     const url = `${origin}${path}`;
+    const officeName = `${site.name} — ${site.practice}`;
 
     return {
       // Each content route sets its own title and description. Never add og:image here.
@@ -97,7 +98,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         { title: siteTitle },
         { name: "description", content: siteDescription },
         { name: "author", content: site.name },
-        { property: "og:site_name", content: `${site.name} — ${site.practice}` },
+        { property: "og:site_name", content: officeName },
         { property: "og:locale", content: "pt_BR" },
         { property: "og:title", content: siteTitle },
         { property: "og:description", content: siteDescription },
@@ -121,32 +122,60 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           type: "application/ld+json",
           children: JSON.stringify({
             "@context": "https://schema.org",
-            "@type": "LegalService",
-            name: `${site.name} — ${site.practice}`,
-            description: siteDescription,
-            url: `${origin}/`,
-            "@id": `${origin}/#escritorio`,
-            telephone: site.phoneE164,
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "Rua Manuel de Oliveira, 269, Torre 2, Sala 417, Patteo Mogilar",
-              addressLocality: "Mogi das Cruzes",
-              addressRegion: "SP",
-              addressCountry: "BR",
-            },
-            areaServed: [
-              { "@type": "City", name: "Mogi das Cruzes" },
-              { "@type": "Country", name: "Brasil" },
+            "@graph": [
+              {
+                "@type": "LegalService",
+                "@id": `${origin}/#escritorio`,
+                name: officeName,
+                alternateName: site.practiceVariants,
+                description: siteDescription,
+                url: `${origin}/`,
+                image: `${origin}/assets/jose-roberto-compartilhamento.jpg`,
+                telephone: site.phoneE164,
+                email: site.email,
+                address: {
+                  "@type": "PostalAddress",
+                  streetAddress: "Rua Manuel de Oliveira, 269, Torre 2, Sala 417, Patteo Mogilar",
+                  addressLocality: "Mogi das Cruzes",
+                  addressRegion: "SP",
+                  addressCountry: "BR",
+                },
+                areaServed: [
+                  { "@type": "City", name: "Mogi das Cruzes" },
+                  { "@type": "Country", name: "Brasil" },
+                ],
+                knowsAbout: areas.map((area) => area.title),
+                sameAs: [site.instagramUrl],
+                founder: { "@id": `${origin}/#advogado` },
+              },
+              {
+                "@type": "Person",
+                "@id": `${origin}/#advogado`,
+                name: site.name,
+                alternateName: site.nameVariants,
+                givenName: "José Roberto",
+                familyName: "Rodrigues Junior",
+                honorificPrefix: "Dr.",
+                jobTitle: "Advogado",
+                identifier: site.oab,
+                url: `${origin}/`,
+                image: `${origin}/assets/jose-roberto-retrato.webp`,
+                telephone: site.phoneE164,
+                email: site.email,
+                worksFor: { "@id": `${origin}/#escritorio` },
+                workLocation: { "@type": "Place", name: "Mogi das Cruzes — SP" },
+                sameAs: [site.instagramUrl],
+              },
+              {
+                "@type": "WebSite",
+                "@id": `${origin}/#site`,
+                url: `${origin}/`,
+                name: officeName,
+                alternateName: [site.name, ...site.practiceVariants],
+                inLanguage: "pt-BR",
+                publisher: { "@id": `${origin}/#escritorio` },
+              },
             ],
-            knowsAbout: areas.map((area) => area.title),
-            email: site.email,
-            sameAs: [site.instagramUrl],
-            founder: {
-              "@type": "Person",
-              name: site.name,
-              jobTitle: "Advogado",
-              identifier: site.oab,
-            },
           }),
         },
       ],

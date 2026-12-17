@@ -13,7 +13,7 @@ export type Area = {
 };
 
 const office =
-  "O escritório José Roberto Rodrigues Jr. — Advocacia tem atuação multidisciplinar e atende pessoas físicas e jurídicas, em Mogi das Cruzes e em todo o território nacional.";
+  "O escritório José Roberto Rodrigues Junior — Advocacia tem atuação multidisciplinar e atende pessoas físicas e jurídicas, em Mogi das Cruzes e em todo o território nacional.";
 
 export const areas: Area[] = [
   {
@@ -21,9 +21,9 @@ export const areas: Area[] = [
     title: "Direito Criminal",
     summary:
       "Atuação na defesa criminal, com acompanhamento de investigações, procedimentos e processos, observando os direitos e garantias fundamentais.",
-    seoTitle: "Advogado Criminalista em Mogi das Cruzes | José Roberto Rodrigues Jr.",
+    seoTitle: "Advogado Criminalista em Mogi das Cruzes | José Roberto Rodrigues Junior",
     seoDescription:
-      "Direito Criminal em Mogi das Cruzes: acompanhamento de investigações, procedimentos e processos criminais. José Roberto Rodrigues Jr. — Advocacia.",
+      "Direito Criminal em Mogi das Cruzes: acompanhamento de investigações, procedimentos e processos criminais. José Roberto Rodrigues Junior — Advocacia.",
     presentation: [
       office,
       "No Direito Criminal, o trabalho é direcionado ao acompanhamento de investigações, procedimentos e processos, com atenção aos direitos e garantias fundamentais de cada pessoa.",
@@ -45,9 +45,9 @@ export const areas: Area[] = [
     title: "Direito Civil",
     summary:
       "Atuação em questões da esfera civil, envolvendo relações entre pessoas físicas e jurídicas, direitos, obrigações e conflitos civis.",
-    seoTitle: "Advogado de Direito Civil em Mogi das Cruzes | José Roberto Rodrigues Jr.",
+    seoTitle: "Advogado de Direito Civil em Mogi das Cruzes | José Roberto Rodrigues Junior",
     seoDescription:
-      "Direito Civil em Mogi das Cruzes: relações entre pessoas físicas e jurídicas, direitos, obrigações e conflitos civis. José Roberto Rodrigues Jr. — Advocacia.",
+      "Direito Civil em Mogi das Cruzes: relações entre pessoas físicas e jurídicas, direitos, obrigações e conflitos civis. José Roberto Rodrigues Junior — Advocacia.",
     presentation: [
       office,
       "No Direito Civil, a atuação considera as relações entre pessoas físicas e jurídicas, os direitos e as obrigações envolvidos e as particularidades de cada conflito.",
@@ -69,9 +69,9 @@ export const areas: Area[] = [
     title: "Direito de Família",
     summary:
       "Atuação em questões jurídicas das relações familiares, como casamento, união estável, divórcio, guarda, convivência e alimentos.",
-    seoTitle: "Advogado de Direito de Família em Mogi das Cruzes | José Roberto Rodrigues Jr.",
+    seoTitle: "Advogado de Direito de Família em Mogi das Cruzes | José Roberto Rodrigues Junior",
     seoDescription:
-      "Direito de Família em Mogi das Cruzes: casamento, união estável, divórcio, guarda, convivência e alimentos. José Roberto Rodrigues Jr. — Advocacia.",
+      "Direito de Família em Mogi das Cruzes: casamento, união estável, divórcio, guarda, convivência e alimentos. José Roberto Rodrigues Junior — Advocacia.",
     presentation: [
       office,
       "No Direito de Família, cada situação é tratada com discrição e atenção às particularidades das relações e das pessoas envolvidas.",
@@ -93,9 +93,9 @@ export const areas: Area[] = [
     title: "Direito do Trabalho",
     summary:
       "Atuação em questões das relações de trabalho, envolvendo direitos e deveres de empregados e empregadores.",
-    seoTitle: "Advogado Trabalhista em Mogi das Cruzes | José Roberto Rodrigues Jr.",
+    seoTitle: "Advogado Trabalhista em Mogi das Cruzes | José Roberto Rodrigues Junior",
     seoDescription:
-      "Direito do Trabalho em Mogi das Cruzes: direitos e deveres nas relações entre empregados e empregadores. José Roberto Rodrigues Jr. — Advocacia.",
+      "Direito do Trabalho em Mogi das Cruzes: direitos e deveres nas relações entre empregados e empregadores. José Roberto Rodrigues Junior — Advocacia.",
     presentation: [
       office,
       "No Direito do Trabalho, a atuação considera os direitos e os deveres de empregados e empregadores e as circunstâncias de cada relação de trabalho.",
@@ -117,9 +117,9 @@ export const areas: Area[] = [
     title: "Direito Imobiliário",
     summary:
       "Atuação em questões jurídicas envolvendo imóveis, como compra e venda, locação, posse, propriedade e regularização.",
-    seoTitle: "Advogado de Direito Imobiliário em Mogi das Cruzes | José Roberto Rodrigues Jr.",
+    seoTitle: "Advogado de Direito Imobiliário em Mogi das Cruzes | José Roberto Rodrigues Junior",
     seoDescription:
-      "Direito Imobiliário em Mogi das Cruzes: compra e venda, locação, posse, propriedade e regularização de imóveis. José Roberto Rodrigues Jr. — Advocacia.",
+      "Direito Imobiliário em Mogi das Cruzes: compra e venda, locação, posse, propriedade e regularização de imóveis. José Roberto Rodrigues Junior — Advocacia.",
     presentation: [
       office,
       "No Direito Imobiliário, a atuação envolve a análise de documentos e das circunstâncias de cada negócio ou conflito relacionado a imóveis.",
@@ -141,9 +141,9 @@ export const areas: Area[] = [
     title: "Direito das Sucessões",
     summary:
       "Atuação em questões relacionadas à transmissão de bens após o falecimento, como inventário, partilha e testamento.",
-    seoTitle: "Advogado de Direito das Sucessões em Mogi das Cruzes | José Roberto Rodrigues Jr.",
+    seoTitle: "Advogado de Direito das Sucessões em Mogi das Cruzes | José Roberto Rodrigues Junior",
     seoDescription:
-      "Direito das Sucessões em Mogi das Cruzes: inventário, partilha de bens e testamento. José Roberto Rodrigues Jr. — Advocacia.",
+      "Direito das Sucessões em Mogi das Cruzes: inventário, partilha de bens e testamento. José Roberto Rodrigues Junior — Advocacia.",
     presentation: [
       office,
       "No Direito das Sucessões, cada situação é examinada com cuidado, considerando a composição da família, os bens envolvidos e as regras legais aplicáveis.",
@@ -165,9 +165,9 @@ export const areas: Area[] = [
     title: "Direito Empresarial e Contratual",
     summary:
       "Atuação em questões jurídicas da atividade empresarial e na elaboração, análise e revisão de contratos.",
-    seoTitle: "Advogado Empresarial e de Contratos em Mogi das Cruzes | José Roberto Rodrigues Jr.",
+    seoTitle: "Advogado Empresarial e de Contratos em Mogi das Cruzes | José Roberto Rodrigues Junior",
     seoDescription:
-      "Direito Empresarial e Contratual em Mogi das Cruzes: questões da atividade empresarial e elaboração, análise e revisão de contratos. José Roberto Rodrigues Jr. — Advocacia.",
+      "Direito Empresarial e Contratual em Mogi das Cruzes: questões da atividade empresarial e elaboração, análise e revisão de contratos. José Roberto Rodrigues Junior — Advocacia.",
     presentation: [
       office,
       "No Direito Empresarial e Contratual, a atuação envolve assessoria e consultoria a empresas e a pessoas físicas, a partir da análise de cada negócio e de cada contrato.",
@@ -189,9 +189,9 @@ export const areas: Area[] = [
     title: "Direito do Consumidor",
     summary:
       "Atuação em questões das relações de consumo, envolvendo direitos e deveres de consumidores e fornecedores de produtos e serviços.",
-    seoTitle: "Advogado de Direito do Consumidor em Mogi das Cruzes | José Roberto Rodrigues Jr.",
+    seoTitle: "Advogado de Direito do Consumidor em Mogi das Cruzes | José Roberto Rodrigues Junior",
     seoDescription:
-      "Direito do Consumidor em Mogi das Cruzes: direitos e deveres nas relações entre consumidores e fornecedores. José Roberto Rodrigues Jr. — Advocacia.",
+      "Direito do Consumidor em Mogi das Cruzes: direitos e deveres nas relações entre consumidores e fornecedores. José Roberto Rodrigues Junior — Advocacia.",
     presentation: [
       office,
       "No Direito do Consumidor, a atuação considera os direitos e os deveres de consumidores e fornecedores e as circunstâncias de cada relação de consumo.",

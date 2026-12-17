@@ -5,7 +5,7 @@ import { SectionHeading } from "@/components/site/SectionHeading";
 import { container } from "@/components/site/styles";
 import { articles } from "@/content/articles";
 
-const title = "Conteúdo Jurídico | José Roberto Rodrigues Jr. — Advocacia";
+const title = "Conteúdo Jurídico | José Roberto Rodrigues Junior — Advocacia";
 const description =
   "Informação jurídica educativa sobre Direito Criminal, Civil, de Família, do Trabalho, Imobiliário, das Sucessões, Empresarial e Contratual e do Consumidor.";
 
