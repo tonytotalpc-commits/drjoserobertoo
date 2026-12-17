@@ -36,7 +36,7 @@ use the editor.
 - Header, footer and the WhatsApp button wrap `<Outlet />` in `src/routes/__root.tsx`; canonical URL, og:url and LegalService, Person and WebSite JSON-LD are built there from `site.url`, as is the home share image. Why: every host must point search engines to the one official domain.
 - Colors and fonts come from tokens in `src/styles.css` (single dark theme); shared class strings are in `src/components/site/styles.ts`. Why: consistent identity.
 - Scroll entrances use `Reveal`; every animation must be disabled under `prefers-reduced-motion` in `src/styles.css`.
-- Photos are real files in `public/assets/` referenced by `/assets/<name>` paths (never `.asset.json` pointers or `/__l5e/` URLs); the favicon is `public/favicon.svg`. Why: the site must also deploy from GitHub to Vercel.
+- Photos are real files in `public/assets/` referenced by `/assets/<name>` paths (never `.asset.json` pointers or `/__l5e/` URLs); the favicon set (`favicon.svg`, `favicon.ico`, `favicon-*.png`, `apple-touch-icon.png`, `site.webmanifest`) sits in `public/` and is the header's JR monogram outlined from Cormorant Garamond; regenerate all sizes together. Why: the site must also deploy from GitHub to Vercel.
 - Practice areas are entries in `src/content/areas.ts`; home cards, header dropdown, `/areas-de-atuacao/$slug` pages and the sitemap all derive from that list, and FAQ items live in `src/content/faq.ts`. Why: adding or renaming an area is one edit.
 - The OAB number (`site.oab`) is rendered only in `SiteFooter`; no other page, heading or meta description shows it. Why: client requirement.
 - Removed area slugs go in `areaRedirects` in `src/content/areas.ts` (permanent redirect in the area route loader). Why: old links keep working.
