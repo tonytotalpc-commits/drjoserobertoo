@@ -108,9 +108,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       ],
       links: [
         { rel: "stylesheet", href: appCss },
-        // Office mark (JR monogram) in every format browsers and search engines ask for.
+        // Office logo emblem (cropped from the official logo) in every format browsers and search engines ask for.
         { rel: "icon", href: "/favicon.ico", sizes: "48x48" },
-        { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
         { rel: "icon", href: "/favicon-96x96.png", type: "image/png", sizes: "96x96" },
         { rel: "icon", href: "/favicon-192x192.png", type: "image/png", sizes: "192x192" },
         { rel: "apple-touch-icon", href: "/apple-touch-icon.png", sizes: "180x180" },
@@ -137,7 +136,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                 description: siteDescription,
                 url: `${origin}/`,
                 image: `${origin}/assets/jose-roberto-compartilhamento.jpg`,
-                logo: `${origin}/favicon-512x512.png`,
+                logo: `${origin}/assets/logo-jose-roberto-advocacia.jpg`,
                 telephone: site.phoneE164,
                 email: site.email,
                 address: {
